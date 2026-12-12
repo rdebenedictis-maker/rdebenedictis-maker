@@ -22,7 +22,7 @@ Villa Sistemi Medicali has designed and built X-ray systems for medical radiolog
 
 [Nexum Future Labs](https://nexumfuturelabs.org) is an independent research and science-communication collective on emerging technology. I co-author its series *Connecting the Future*, published in English, Italian and Spanish. Three of fifteen planned volumes are out: *Artificial Intelligence Unveiled*, *Cybersecurity and Digital Identity*, *Blockchain and the Future of the Web*.
 
-The production side is built in-house: research and editing workflows with AI agents, editions adapted to each market rather than translated, and scripts that turn manuscripts into print and Kindle editions.
+The production side is built in-house: research and editing workflows with AI agents, editions adapted to each market rather than translated, and scripts that turn manuscripts into print and Kindle editions ([book-production-tools](https://github.com/rdebenedictis-maker/book-production-tools)).
 
 ## How I work with AI
 
@@ -30,6 +30,8 @@ The production side is built in-house: research and editing workflows with AI ag
 - Every answer can be traced back to its source.
 - A new tool is tested against outcomes already known before anyone relies on it.
 - More than one vendor (Claude Code, Codex), so no process depends on a single supplier.
+
+The method, with two ready-to-use skills: [claude-code-workflow](https://github.com/rdebenedictis-maker/claude-code-workflow).
 
 ## Background
 
